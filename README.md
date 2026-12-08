@@ -9,7 +9,7 @@ A responsive portfolio website built with **React**, **HTML5**, **CSS3**, and **
 - **Responsive Design** - Adapts to desktop, tablet, and mobile screens
 - **Accessible Navigation** - Sticky section navigation, keyboard focus states, and reduced-motion support
 - **Skills Section** - A concise overview of technical skills
-- **Professional Experience** - Current Process Associate role and transferable workplace skills
+- **Professional Experience** - Current Ziathlon role managing social media and helping create company websites
 - **Certificates** - Completed Debt Recovery Agent (DRA) certificate and key learning areas
 - **Projects Showcase** - Link to your GitHub repositories with project descriptions
 - **Resume Integration** - Download and view your resume directly from the portfolio
