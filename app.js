@@ -84,7 +84,6 @@ function Portfolio() {
               <li><a href="#skills" onClick={event => navigateToSection(event, 'skills')}>Skills</a></li>
               <li><a href="#certificates" onClick={event => navigateToSection(event, 'certificates')}>Certificates</a></li>
               <li><a href="#projects" onClick={event => navigateToSection(event, 'projects')}>Projects</a></li>
-              <li><a href="#resume" onClick={event => navigateToSection(event, 'resume')}>Resume</a></li>
               <li><a href="#contact" onClick={event => navigateToSection(event, 'contact')}>Contact</a></li>
             </ul>
           </div>
@@ -285,29 +284,6 @@ function Portfolio() {
                   </a>
                 </div>
               ))}
-            </div>
-          </div>
-        </section>
-
-        <section id="resume" className="resume-section section-shell">
-          <div className="resume-copy">
-            <p className="section-kicker">Resume</p>
-            <h2>A little more <span>on paper.</span></h2>
-            <p className="resume-intro">Explore my background, education, and the skills I bring to a team.</p>
-          </div>
-          <div className="resume-container">
-            <div className="resume-preview">
-              <span className="resume-file-icon" aria-hidden="true">PDF</span>
-              <span><strong>Anish_Kumar_M_Resume</strong><small>Resume · PDF document</small></span>
-              <span className="resume-file-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div className="resume-actions">
-              <a href="resume.pdf" download="Anish_Kumar_M_Resume.pdf" className="resume-btn">
-                Download resume <span aria-hidden="true">↓</span>
-              </a>
-              <a href="resume.pdf" target="_blank" rel="noopener noreferrer" className="resume-btn-secondary">
-                View PDF <span aria-hidden="true">↗</span>
-              </a>
             </div>
           </div>
         </section>

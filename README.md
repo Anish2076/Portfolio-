@@ -12,7 +12,7 @@ A responsive portfolio website built with **React**, **HTML5**, **CSS3**, and **
 - **Professional Experience** - Current Ziathlon role managing social media and helping create company websites
 - **Certificates** - Completed Debt Recovery Agent (DRA) certificate and key learning areas
 - **Projects Showcase** - Link to your GitHub repositories with project descriptions
-- **Resume Integration** - Download and view your resume directly from the portfolio
+- **Resume Integration** - Access and download your resume from the About section
 - **Contact Information** - Clickable email and phone details, plus location
 - **Social Media Links** - Connect with LinkedIn, GitHub, and other platforms
 - **Modern UI** - A charcoal portfolio with warm-gold accents, a black hero, and a responsive two-column layout
@@ -42,14 +42,13 @@ portfolio/
 
 1. **Navigation Bar** - Sticky navbar with links to all sections
 2. **Hero Section** - Welcome message with CTA button and profile image
-3. **About Me** - Detailed information about you and your career goals
+3. **About Me** - Detailed information about you and your career goals, with resume access
 4. **Professional Experience** - Current role and skills developed at work
 5. **Technical Skills** - Technical and professional skills grouped by category
 6. **Certificates** - Completed training and key learning areas
 7. **Featured Projects** - Grid showcasing your GitHub projects
-8. **Resume** - Download and view your resume
-9. **Contact** - Contact information and social media links
-10. **Footer** - Copyright information
+8. **Contact** - Contact information and social media links
+9. **Footer** - Copyright information
 
 ## 🚀 How to Use
 
